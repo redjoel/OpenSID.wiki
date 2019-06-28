@@ -1,0 +1,35 @@
+PROSES INSTALL OPENSID
+
+Bagian 1 – Installasi Xampp (Webserver)
+1. Jalankan installer xampp.
+2. Arahkan installasi xampp ke drive “D” misal D://xampp apabila memiliki drive/partisi “D” namun apabila tidak memiliki drive/partisi “D” silahkan install xampp ke drive “C” misal C://xampp
+3. Pada saat installasi xampp pastikan hilangkan tanda cek pada “Learn About Bitnami”
+4. Biarkan installasi xampp berjalan sampai selesai.
+5. Setelah installasi xampp selesai silahkan jalankan aplikasi xampp (Xampp Control Panel)
+6. Setelah muncul jendela aplikasi xampp seperti gambar dibawah ini
+7. Selanjutnya tekan (klik) tombol “Config” pada menu pojok kanan atas hingga muncul seperti gambar dibawah ini
+8. Berikan tanda cek pada Apache dan MySQL agar Apache dan MySQL menjadi bagian service dari windows dengan harapan dapat berjalan auto start berbarengan dengan start up windows.
+9. Berikan juga tanda cek pada “Start Control Panel Minimized” lalu tekan tombol “Save”.
+Sampai sini proses installasi xampp sudah selesai. Sekarang lanjutkan ke bagian installasi OpenSID
+
+Bagian 2 – Installasi OpenSID
+1. Buka folder path installasi xampp yang telah anda install sebelumnya misal di drive “C” berarti anda harus buka folder C://xampp (semua tergantung di drive mana anda install xampp)
+2. Selanjutnya buka folder “htdocs” lalu buat folder “opensid” didalam folder “htdocs” tersebut
+3. Selanjutnya extraklah Source Code/Master OpenSID yang ada didalam flashdisk kedalam folder opensid yang telah ada buat tadi 
+4. Setelah mendapatkan source dari Opensid “Rename” folder “desa-contoh” hingga menjadi “desa”
+5. Kemudian buka folder “config” yang terdapat didalam folder desa.
+6. Dalam folder “config” terdapat 3 buah file (baca-ini.txt, config.php dan database.php)
+7. Sekarang edit file “database.php” 
+8. Ubah isi file database.php dan sesuaikan nama database yang ingin digunakan.
+9. Kemudian buka salah satu aplikasi browser anda (Google Chrome atau Mozilla Firefox sangat direkomendasi)
+10. Akses ke halaman http://localhost/phpmyadmin
+11. Kemudian buatlah database dengan namayang sesuai seperti nama database yang anda isi pada file database.php, lihat gambar dibawah
+12. Untuk proses import silahkan cari file dengan extension .sql (contoh_data_awal_20161124.sql)yang ada didalam folder “Opensid” yang ada didalam “htdocs”.Proses import :setelah file sql dipilih lanjutkan proses dengan scolling ke bawah dan eksekusi dengan menekan tombol “Go”
+13. Apabila proses lancer berarti anda telah berhasil mengimport table database opensid
+14. Sampai proses ini selesai berarti anda telah berhasil install aplikasi Opensid
+15. Selanjutnya silahkan akses opensid via browser anda dengan alamat akseshttp://localhost/opensid
+16. Apabila anda melihat halaman opensid seperti gambar dibawah berarti installasi opensid telah sukses
+17. Untuk masuk ke halaman admin dari opensid silahkan anda scrolling ke bawah dah silahkan ada klik link dengan tulisan “Aplikasi Sistem Informasi Desa (SID) atau anda bisa langsung akses ke halaman http://localhost/opensid/index.php/siteman
+18. Silahkan anda login dengan menggunakan username : admin dan password : sid304
+19. Setelah anda berhasil masuk kehalaman admin opensid disarankan untuk mengganti password admin melalui menu pengguna.
+20. Selamat menggunakan opensi
